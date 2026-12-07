@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I am Shabthana.
+Higher Diploma in Software Engineering Student at ICBT Campus (Cardiff Metropolitan University).
+Aspiring Software Developer
+ 
+About Me
+Currently learning Software Engineering.
+Interested in Mobile Application Development.
+Interested in Web Development.
+Enjoy building creative projects.
+Always willing to learn new technologies.
 
-<!--
-**VShabthana/VShabthana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technologies & Tools
+HTML
+CSS
+Java
+C#
+React Native
+Expo
+SQL
+PHP
+Python
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My Projects
+MediConnect – Healthcare Appointment Booking Application
+AgriConnect – Supplier Management System
+Moodify- Music Listening Application with mood-based song recommendations.
+EcoSprout – Plant Nursery Website
+GreenBin – Smart Waste Management System
