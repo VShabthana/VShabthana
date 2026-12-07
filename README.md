@@ -1,5 +1,5 @@
 
-Hi, I'm Shabthana! 👋
+Hi, I'm Shabthana! 
 
 Higher Diploma in Software Engineering Student at ICBT Campus.
 
@@ -32,7 +32,7 @@ My Projects
 - **EcoSprout** – Plant Nursery Website.
 - **GreenBin** – Smart Waste Management System.
 
-## 📫 Connect With Me
+Connect With Me
 - GitHub: [@VShabthana](https://github.com/VShabthana)
 
 
